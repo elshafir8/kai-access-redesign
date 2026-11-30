@@ -1,0 +1,78 @@
+name: access_kai_fix
+description: Aplikasi pemesanan tiket dan layanan KAI.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - images/jakarta.jpg
+    - images/bandung.jpg
+    - images/jogja.jpg
+    - images/semarang.jpg
+    - images/surabaya.jpg
+    - images/malang.jpg
+    - images/jakarta.jpg
+    - images/bandung.jpg
+    - images/jogja.jpg
+    - images/semarang.jpg
+    - images/surabaya.jpg
+    - images/header_bg.jpg
+    - images/promo1.jpg
+    - images/promo2.jpg
+    - images/info1.jpg
+    - images/info2.jpg
+    - images/Background.jpg
+    - images/tiket.png
+    - images/Bukittinggi.jpg
+    - images/promo3.jpg
+    - images/info3.jpg
+    - images/Background.jpg
+    - images/tiket.png
+    - images/mexolinee.jpg
+    - images/cakrabuana.jpg
+    - images/gunungjati.jpg
+    - images/kiyanaa.jpg
+    - images/larissa.jpg
+    - images/larissaaa.jpg
+    - images/sancakautara.jpg
+    - images/assa.jpg
+    - images/profile.jpeg
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "images/icon/logo_kai.png"
+  adaptive_icon_background: "#F5F5FA"
+  adaptive_icon_foreground: "images/icon/logo_kai.png"
+
+
+
+
